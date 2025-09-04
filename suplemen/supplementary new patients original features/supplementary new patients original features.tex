@@ -1,0 +1,92 @@
+\documentclass[a4paper,fleqn]{ieeecolor}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+\begin{table}[!ht]
+     \centering
+     \caption{precision result on new patients data implemented in several models using their original features}
+     \label{tab: precision new patients original}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l|l|l|l|l| }
+ \hline
+ \multicolumn{8}{|l|}{\textcolor{blue}{\textbf{Precision New Original Data Patients}}}\\
+ \hline
+      \textbf{Classification Models:}     & \textbf{SVMl}  & \textbf{SVMnl}  & \textbf{GNB}   & \textbf{KNN}     & \textbf{DT}     & \textbf{RF}  & \textbf{GCNs}   \\[0.1 cm] \hline
+        \textbf{Feature Extraction:}      &  \textcolor{red}{Rank 2}        & \textcolor{red}{Rank 5}          & \textcolor{red}{Rank 4}         & \textcolor{red}{Rank 1}           & \textcolor{red}{Rank 7}          & \textcolor{red}{Rank 3}    &  \textcolor{red}{Rank 6}     \\[0.1 cm] \hline
+        Netpro2vecMetgraphs        & 0.965         & \textcolor{blue}{\textbf{0.935}}           &    0.853       &  0.967  & 0.807  &  0.930  & \textcolor{blue}{\textbf{0.933}} \\[0.1 cm] \hline
+        Netpro2vecNDD              &  0.968        & 0.931           &    0.832       &  0.967  &  0.777 &  0.888  & 0.906 \\[0.1 cm] \hline
+        Netpro2vecTM1              & \textcolor{blue}{\textbf{0.971}}  & 0.899  & 0.738          &   0.851          &   0.790       &   0.794 &    0.791  \\[0.1 cm] \hline
+        Netpro2vecTM2     &  0.895       &   0.857     &  0.733  & 0.779  &  0.545   &  0.769      &   0.704  \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1   & 0.961        & 0.926        &    0.868       &  0.911    &  0.647     &  0.888     &  0.883  \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1&&&&&&&\\
+        +TM2             &  0.834        &  0.790         &     0.721       & 0.728    & 0.498     &    0.691     &   0.695 \\[0.1 cm] \hline
+        Graph2Vec      & 0.846         &  0.876        &   0.435    &   0.914       &    0.884      &  0.888     &  0.916  \\[0.1 cm] \hline
+        GL2Vec                            & 0.962        &  0.928         & \textcolor{blue}{\textbf{0.939}} &    \textcolor{blue}{\textbf{0.975}}     &   \textcolor{blue}{\textbf{0.914}}         &   \textcolor{blue}{\textbf{0.960}}      &   0.909 \\[0.1 cm] \hline
+        FeatherGraph                      &   0.730       & 0.655           &  0.614   &  0.667   &  0.654          &   0.663     &  0.718  \\[0.1 cm] \hline
+        
+    \end{tabular}}
+ \end{table}
+ 
+ \begin{table}[!ht]
+     \centering
+     \caption{recall result on new patients data implemented in several models using their original features}
+     \label{tab: recall new patients original}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l|l|l|l|l| }
+ \hline
+ \multicolumn{8}{|l|}{\textcolor{blue}{\textbf{Recall New Original Data Patients}}}\\
+ \hline
+      \textbf{Classification Models:}     & \textbf{SVMl}  & \textbf{SVMnl}  & \textbf{GNB}   & \textbf{KNN}     & \textbf{DT}     & \textbf{RF}  & \textbf{GCNs}   \\[0.1 cm] \hline
+        \textbf{Feature Extraction:}      &  \textcolor{red}{Rank 2}        & \textcolor{red}{Rank 6}          & \textcolor{red}{Rank 4}         & \textcolor{red}{Rank 1}           & \textcolor{red}{Rank 7}          & \textcolor{red}{Rank 3}    &  \textcolor{red}{Rank 5}     \\[0.1 cm] \hline
+        Netpro2vecMetgraphs        & 0.964         & \textcolor{blue}{\textbf{0.927}}           & 0.832          &  0.966  &  0.798 &  0.924  & \textcolor{blue}{\textbf{0.929}} \\[0.1 cm] \hline
+        Netpro2vecNDD              & 0.966        & 0.925           &   0.738        &   0.965 & 0.759  &  0.877  & 0.899 \\[0.1 cm] \hline
+        Netpro2vecTM1              &  \textcolor{blue}{\textbf{0.970}} & 0.889  & 0.699          &   0.827          &   0.786       & 0.742   &  0.775    \\[0.1 cm] \hline
+        Netpro2vecTM2     & 0.894        & 0.856       &  0.683  &  0.744 &  0.469   &   0.760     &  0.699   \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1   & 0.959        & 0.920        &    0.870       &   0.896   &   0.617    &    0.885   &   0.882 \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1&&&&&&&\\
+        +TM2             &   0.808       &  0.758        &     0.656       &  0.615   &   0.457   &    0.694     &  0.666  \\[0.1 cm] \hline
+        Graph2Vec      & 0.841         &  0.849        &  0.483     &   0.899       &    0.838      & 0.884      &  0.912  \\[0.1 cm] \hline
+        GL2Vec                            & 0.959        &   0.919        & \textcolor{blue}{\textbf{0.957}} &  \textcolor{blue}{\textbf{0.974}}       &   \textcolor{blue}{\textbf{0.909}}         &   \textcolor{blue}{\textbf{0.959}}      &   0.902 \\[0.1 cm] \hline
+        FeatherGraph                      &  0.727        &  0.613          &  0.564   &  0.664   &  0.654          &  0.643      &  0.688  \\[0.1 cm] \hline
+       
+    \end{tabular}}
+ \end{table}
+ 
+ \begin{table}[!ht]
+     \centering
+     \caption{F1 score result on new patients data implemented in several models using their original features}
+     \label{tab: F1 score new patients original}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l|l|l|l|l| }
+ \hline
+ \multicolumn{8}{|l|}{\textcolor{blue}{\textbf{F1 Score New Original Data Patients}}}\\
+ \hline
+      \textbf{Classification Models:}     & \textbf{SVMl}  & \textbf{SVMnl}  & \textbf{GNB}   & \textbf{KNN}     & \textbf{DT}     & \textbf{RF}  & \textbf{GCNs}   \\[0.1 cm] \hline
+        \textbf{Feature Extraction:}      &  \textcolor{red}{Rank 2}        & \textcolor{red}{Rank 6}          & \textcolor{red}{Rank 4}         & \textcolor{red}{Rank 1}           & \textcolor{red}{Rank 7}          & \textcolor{red}{Rank 3}    &   \textcolor{red}{Rank 5}    \\[0.1 cm] \hline
+        Netpro2vecMetgraphs        & 0.964         & \textcolor{blue}{\textbf{0.927}}           &   0.831        &  0.966  &  0.796 &  0.924  &  \textcolor{blue}{\textbf{0.929}} \\[0.1 cm] \hline
+        Netpro2vecNDD              &  0.966        &  0.924          &   0.732        &   0.965 &  0.758 & 0.876   &  0.897 \\[0.1 cm] \hline
+        Netpro2vecTM1              & \textcolor{blue}{\textbf{0.970}}  & 0.888  & 0.691          &    0.822         &  0.786        &   0.739 &  0.777    \\[0.1 cm] \hline
+        Netpro2vecTM2     &  0.894       &  0.854      &  0.683  &  0.742 &  0.440   &     0.755   &  0.696   \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1   &  0.959       &   0.919      &     0.868      &  0.892    &  0.589     & 0.885      &   0.881  \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1&&&&&&&\\
+        +TM2             &  0.798        &    0.759       &   0.646         &  0.607   &  0.442    &   0.696      &    0.664\\[0.1 cm] \hline
+        Graph2Vec      & 0.839         & 0.843         &   0.397    &   0.897       &   0.838       &   0.884    & 0.911   \\[0.1 cm] \hline
+        GL2Vec                            & 0.959        &  0.919         &  \textcolor{blue}{\textbf{0.957}} &   \textcolor{blue}{\textbf{0.974}}      &    \textcolor{blue}{\textbf{0.909}}         &   \textcolor{blue}{\textbf{0.959}}       &  0.902 \\[0.1 cm] \hline
+        FeatherGraph                      &  0.725        &  0.611          &   0.529  &   0.654  &  0.654          &  0.646      &   0.698  \\[0.1 cm] \hline
+        
+    \end{tabular}}
+ \end{table}
+
+\end{document}

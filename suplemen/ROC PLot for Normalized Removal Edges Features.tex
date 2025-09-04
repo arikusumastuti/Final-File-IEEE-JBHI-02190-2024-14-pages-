@@ -1,0 +1,161 @@
+\documentclass[a4paper,fleqn]{article}
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+\section{ROC chart for The T2DM Sensitivity and Specificity in Normalized Removal Edges Feature}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_128 SVMnl Norm Perturb T2DM.png}
+         \caption{SVMnl/Rank 2}
+         \label{Rank 2 normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_128 SVMl Norm Perturb T2DM.png}
+         \caption{SVMl/Rank 3}
+         \label{Rank 3 normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_128 KNN Norm Perturb T2DM.png}
+         \caption{KNN/Rank 4}
+         \label{Rank 4 normalized perturbation}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_128 RF Norm Pertub T2DM.png}
+         \caption{RF/Rank 5}
+         \label{Rank 5 normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_196 GNB Norm Perturb T2DM.png}
+         \caption{GNB/Rank 6}
+         \label{Rank 6 normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minMax_1_80_196 DT Norm Perturb T2DM.png}
+         \caption{DT/Rank 7}
+         \label{Rank 7 normalized perturbation}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\section{ROC chart for The non-T2DM Sensitivity and Specificity in Normalized Removal Edges Feature}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_meanSum_1_80_128 SVMnl Norm Pertturb nonT2DM.png}
+         \caption{SVMnl/Rank 2}
+         \label{Rank 2 non-T2DM normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_1_80_64 SVMl Norm Perturb nonT2DM.png}
+         \caption{SVMl/Rank 3}
+         \label{Rank 3 non-T2DM normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_2_80_128 RF Norm Perturb nonT2DM.png}
+         \caption{RF/Rank 4}
+         \label{Rank 4 non-T2DM normalized perturbation}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minMax_1_80_128 DT Norm Perturb nonT2DM.png}
+         \caption{DT/Rank 5}
+         \label{Rank 5 non-T2DM normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_1_80_64 KNN Norm Perturb nonT2DM.png}
+         \caption{KNN/Rank 6}
+         \label{Rank 6 non-T2DM normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_1_80_64 GNB Norm Perturb nonT2DM.png}
+         \caption{GNB/Rank 7}
+         \label{Rank 6 non-T2DM normalized perturbation}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\newpage
+
+   \section{ROC chart for The Healthy Sensitivity and Specificity in Normalized Removal Edges Feature}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minMax_1_80_196 SVMl Norm Perturb Healthy.png}
+         \caption{SVMl/Rank 2}
+         \label{Rank 2 Healthy normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minMax_2_80_196 KNN Norm Perturb Healthy.png}
+         \caption{KNN/Rank 3}
+         \label{Rank 3 Healthy normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minSum_2_80_196 DT Norm Perturb Healthy.png}
+         \caption{DT/Rank 4}
+         \label{Rank 4 Healthy normalized perturbation}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_meanSum_1_80_196 GNB Norm Perturb Helathy.png}
+         \caption{GNB/Rank 5}
+         \label{Rank 5 Healthy normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_meanSum_2_80_196 SVMnl Norm Perturb Health.png}
+         \caption{SVMnl/Rank 6}
+         \label{Rank 6 Healthy normalized perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minSum_1_80_64 RF Norm Perturb Health.png}
+         \caption{RF/Rank 7}
+         \label{Rank 7 Healthy normalized perturbation}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+\end{document}

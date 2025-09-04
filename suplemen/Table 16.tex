@@ -1,0 +1,166 @@
+\documentclass[a4paper,fleqn]{article}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+\usepackage{pdflscape}
+\usepackage{xcolor}
+
+\begin{document}
+
+\begin{landscape}
+    
+\section{Experiment 2: After Perturbation  (Experiment on Feature Data using Removal Edges Method)}
+\textbf{DESCRIPTION:} Experiment 2 is conducted on statistical tests between removal edges and normalized of removal feature. 
+\begin{enumerate}
+    \item Subsection \ref{removeVsNorm} describes statistical tests for classification based the removal edges feature compare to the normalized of removal edges. The removal edges feature consists of Netpro2VecMetgraphs, Netpro2VecNDD, Netpro2VecTM1, Netpro2VecTM2, Netpro2VecNDD+TM1, Netpro2VecNDD+TM1+TM2, Graph2Vec, GL2Vec, FeatherGraph, and SF after randomly deleted 10\%\ Metgraph edges. Meanwhile, normalized of removal edges refer to all removal edges features data that have been normalized using the min-max method, ensuring that feature values fall within the interval [0,1]. 
+    \item In Subsection \ref{removeVsNorm},  we carry out statistical tests, including accuracy, precission, recall, and F1-score from all models-based graph embeddings.
+    \item Following Table \ref{tab: accuracy result for perturbation purpose} until Table \ref{tab: F1 result for perturbation purpose} ilustrate the test results.
+    \item  Section \ref{figure removedVsNorm} presents Figure \ref{fig:Accuracy result removed Vs normalized removed} until Figure \ref{fig:F1 result removed Vs normalized removed} as visualization of the statistical test results 
+\end{enumerate}
+\textbf{RESUME:}
+The comparison resume is based on the percentage difference of removal edges feature compare to the normalized of removal edges. Rely on the accuracy, precision, recall, and F1-score, we describe the best and the lowest percentage difference as follow:
+\begin{enumerate}
+    \item The best percentage difference of accuracies are  GCNs, DT, GNB, and RF with percentage difference of original compare to their normalized feature that is about 0.000\%. Meanwhile the lowest is in non linear SVM (SVMnl) that is about 2.570\%.
+    \item The best percentage difference of precisions are in GCNs, GNB, DT, and RF about 0.000\%, meanwhile the lowest is in SVMnl that is about 3.352\%.
+    \item The best percentage difference of recall are found in all classification models that is about 0.000\%. 
+    \item The best percentage difference of F1-score are also found in all classification models that is about 0.000\%
+\end{enumerate}
+\textbf{CONCLUSION}: Based on the statistical tests analyzing the effect of removal edges feature compare to the normalized of removal edges, we conclude that the best-performing model are in GCNs and DT, which are defending 0.000\% percentage difference of accuracy, precision, recall, and F1-score. This is followed by GNB and RF, which are also defending 0.000\% percentage difference of recall, and F1-score, except for accuracy. Finally we found SVMl and SVMnl which are just consistent in defending 0.000\% percentage difference of recall and F1-Score.
+
+\newpage
+\subsection{Classification based removed Edges Vs Normalized of Removal Edges}\label{removeVsNorm}
+
+\begin{table}[!ht]
+    \caption{\textbf{Comparison between removed Edges Vs Normalized Features}}
+    \label{tab:temps}
+   \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{Accuracy} }
+     \label{tab: accuracy result for perturbation purpose}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+    \begin{tabular}{ |l|l|l|l|l| }
+\hline
+\multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Accuracy}}}\\
+\hline
+      \textbf{Rank} &\textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+        1 & GCNs   & 1	    & 1	    & 0.000 \\[0.1 cm] \hline
+        2 & SVML   & 0.97	& 0.978 & 0,825 \\[0.1 cm] \hline
+        3 & KNN	   & 0.958	& 0.963 & 0,522 \\[0.1 cm] \hline
+        4 & DT	   & 0.938	& 0.938 & 0.000 \\[0.1 cm] \hline
+        5 & RF/GNB & 0.933  & 0.935 & 0,214 \\[0.1 cm] \hline
+        6 & GNB/RF & 0.933  & 0.933 & 0.000 \\[0.1 cm] \hline
+        7 & SVMnl  & 0.895	& 0.918 & 2.570 \\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+    \hfill
+    \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{Precision} }
+     \label{tab: Precision result for perturbation purpose}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+    \begin{tabular}{ |l|l|l|l|l| }
+    \hline
+    \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Precision}}}\\
+    \hline
+      \textbf{Rank} &\textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+       1& GCNs	 &1	    &1	    &0.000 \\[0.1 cm] \hline
+       2& SVML	 &0.974	&0,979	&0.513 \\[0.1 cm] \hline
+       3& KNN	 &0.956	&0.967	&1.151 \\[0.1 cm] \hline
+       4& GNB	 &0.947	&0.947	&0.000 \\[0.1 cm] \hline
+       5& DT	 &0.946	&0.946	&0.000 \\[0.1 cm] \hline
+       6& RF	 &0.936	&0,936	&0.000 \\[0.1 cm] \hline
+       7& SVMnl &0.895	&0.925	&3.352  \\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+    
+    \vspace{0.5 cm}
+    \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{Recall} }
+     \label{tab: recall result for perturbation purpose}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+    \begin{tabular}{ |l|l|l|l|l| }
+    \hline
+    \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Recall}}}\\
+    \hline
+      \textbf{Rank} &\textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+        1& GCNs    &	1	&1	    &0,000  \\[0.1 cm] \hline
+        2& SVML	   &0.967	&0.967	&0.005 \\[0.1 cm] \hline
+        3& KNN	   &0.957	&0.957	&0.000 \\[0.1 cm] \hline
+        4& GNB/DT  &0.933	&0.933	&0,000 \\[0.1 cm] \hline
+        5& RF/GNB  &0.931	&0,931	&0.000 \\[0.1 cm] \hline
+        6& DT/RF   &0.931	&0.931	&0.000 \\[0.1 cm] \hline
+        7& SVMnl   &0.897	&0.897	&0.000  \\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+    \hfill
+    \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{F1-Score } }
+     \label{tab: F1 result for perturbation purpose}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+    \begin{tabular}{ |l|l|l|l|l| }
+    \hline
+    \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{F1-Score}}}\\
+    \hline
+     \textbf{Rank} &\textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+        1&GCNs	&1	    &1	    &0,000 \\[0.1 cm] \hline
+        2&SVML	&0,969	&0,969	&0,000 \\[0.1 cm] \hline
+        3&KNN   &0,957	&0,957	&0,000 \\[0.1 cm] \hline
+        4&DT	&0,937	&0,937  &0,000 \\[0.1 cm] \hline
+        5&GNB	&0,93	&0,93	&0,000 \\[0.1 cm] \hline
+        6&RF	&0,927	&0,927	&0,000 \\[0.1 cm] \hline
+        7&SVMnl	&0,887	&0,887	&0,000 \\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+ \end{table}
+ 
+\newpage
+\subsection{Figure of Statistical Tests Result}\label{figure removedVsNorm}
+\begin{figure}[!ht]
+\centering
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{Accuracy Removal edges and Normalized Remove Edges.png}
+    \caption{Accuracy}
+    \label{fig:Accuracy result removed Vs normalized removed}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{Precision Removal edges and Normalized Remove Edges.png}
+    \caption{Precision}
+    \label{fig:Precision result removed Vs normalized removed}
+    \end{subfigure}
+
+    \vspace{0.5cm}
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{recall between removed edges .png}
+    \caption{Recall}
+    \label{fig:Recall result removed Vs normalized removed}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{F1.png}
+    \caption{F1-score}
+    \label{fig:F1 result removed Vs normalized removed}
+    \end{subfigure}
+    \caption{Plot between removal edges and normalized of removal edges}
+    \label{fig:experimen 2}
+\end{figure}
+
+\end{landscape}
+
+\end{document}

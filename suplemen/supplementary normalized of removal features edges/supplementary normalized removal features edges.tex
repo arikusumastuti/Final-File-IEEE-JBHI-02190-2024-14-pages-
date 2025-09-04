@@ -1,0 +1,91 @@
+\documentclass[a4paper,fleqn]{ieeecolor}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+\begin{table}[!ht]
+     \centering
+     \caption{precision result using normalized of removal features edges implemented in several classification models}
+     \label{precision of perturbation normalized data}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l|l|l|l|l| }
+ \hline
+ \multicolumn{8}{|l|}{\textcolor{blue}{\textbf{Precision in Normalized of Removal Edges Data Patients}}}\\
+ \hline
+      \textbf{Classification Models:}     & \textbf{SVMl}  & \textbf{SVMnl}  & \textbf{GNB}   & \textbf{KNN}     & \textbf{DT}     & \textbf{RF}  & \textbf{GCNs}   \\[0.1 cm] \hline
+        \textbf{Feature Extraction:}      &  \textcolor{red}{Rank 2}        & \textcolor{red}{Rank 7}          & \textcolor{red}{Rank 4}         & \textcolor{red}{Rank 3}           & \textcolor{red}{Rank 5}          & \textcolor{red}{Rank 6}    &  \textcolor{red}{Rank 1}     \\[0.1 cm] \hline
+        Netpro2vecMetgraphs        &  0.966     & 0.897  &   0.859       &  \textcolor{blue}{\textbf{0.967}} & 0.925  &  0.906  &   \textcolor{blue}{\textbf{1}} \\[0.1 cm] \hline
+        Netpro2vecNDD      & 0.967   &  0.902    &   0.862   &  0.965 & 0.941  &  0.927  & 0.982 \\[0.1 cm] \hline
+        Netpro2vecTM1              &  \textcolor{blue}{\textbf{0.979}} &  \textcolor{blue}{\textbf{0.925}} &  0.853   &  0.957       &      \textcolor{blue}{\textbf{0.946}}  &   0.924 &   \textcolor{blue}{\textbf{1}}  \\[0.1 cm] \hline
+        Netpro2vecTM2     &   0.973    &   0.902   &  0.763 & 0.856 &   0.823 &    0.813  & 0.929   \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1   &    0.978   &    0.869    &     0.836     &  0.951  &   0.940  &    0.865  &  0.982 \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1&&&&&&&\\
+        +TM2             &   0.970      &   0.875     &  0.758      &  0.850  & 0.826    &    0.795    &  0.942 \\[0.1 cm] \hline
+        Graph2Vec      & 0.935    &     0.879    &  0.934   &   0.957    &   0.929   &  \textcolor{blue}{\textbf{0.936}}  &  0.942 \\[0.1 cm] \hline
+        GL2Vec     &   0.936   &   0.911       &  \textcolor{blue}{\textbf{0.947}} &   0.948  &     0.942     &   0.932    & 0.972 \\[0.1 cm] \hline
+        FeatherGraph      &   0.704   &  0.707  &  0.579  &  0.712 &       0.636    &    0.693   &  0.759  \\[0.1 cm] \hline
+        
+    \end{tabular}}
+ \end{table}
+ 
+ \begin{table}[!ht]
+     \centering
+     \caption{recall result using normalized of removal features edges implemented in several classification models }
+     \label{recall of perturbation normalized data}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l|l|l|l|l| }
+ \hline
+ \multicolumn{8}{|l|}{\textcolor{blue}{\textbf{Recall in Normalized of Removal Edges Data Patients}}}\\
+ \hline
+      \textbf{Classification Models:}     & \textbf{SVMl}  & \textbf{SVMnl}  & \textbf{GNB}   & \textbf{KNN}     & \textbf{DT}     & \textbf{RF}  & \textbf{GCNs}   \\[0.1 cm] \hline
+        \textbf{Feature Extraction:}      &  \textcolor{red}{Rank 2}        & \textcolor{red}{Rank 7}          & \textcolor{red}{Rank 5}         & \textcolor{red}{Rank 3}           & \textcolor{red}{Rank 4}          & \textcolor{red}{Rank 6}    &  \textcolor{red}{Rank 1}     \\[0.1 cm] \hline
+        Netpro2vecMetgraphs        &    0.963   & 0.892  &   0.854       & \textcolor{blue}{\textbf{0.962}}  & 0.919  &   0.901 &   \textcolor{blue}{\textbf{1}} \\[0.1 cm] \hline
+        Netpro2vecNDD      & 0.965   &   0.903   &   0.859   &  \textcolor{blue}{\textbf{0.962}} &  0.929 &  0.921  & 0.969 \\[0.1 cm] \hline
+        Netpro2vecTM1              &  \textcolor{blue}{\textbf{0.977}} &  \textcolor{blue}{\textbf{0.918}} &   0.847  & 0.952        &    \textcolor{blue}{\textbf{0.937}}    & 0.919   &  \textcolor{blue}{\textbf{1}}  \\[0.1 cm] \hline
+        Netpro2vecTM2     &    0.967   &   0.892   & 0.740  &  0.860 &  0.809  &   0.796   &  0.921  \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1   &   0.974    &   0.887     &   0.825       &  0.944  &  \textcolor{blue}{\textbf{0.937}}   &    0.869  &   0.981 \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1&&&&&&&\\
+        +TM2             &    0.964     &    0.872    &   0.731     &  0.842  &  0.820   &     0.777   &  0.951 \\[0.1 cm] \hline
+        Graph2Vec      &  0.929   &     0.876    &   0.929  &   0.946    &   0.921   &  \textcolor{blue}{\textbf{0.931}}  & 0.951  \\[0.1 cm] \hline
+        GL2Vec     &   0.929   &   0.895       &  \textcolor{blue}{\textbf{0.933}} &   0.936  &    0.931      &  0.924     & 0.969 \\[0.1 cm] \hline
+        FeatherGraph      &  0.672    &   0.668 &  0.526  & 0.703  &      0.621     &   0.667    &  0.749  \\[0.1 cm] \hline
+        
+    \end{tabular}}
+ \end{table}
+ 
+ \begin{table}[!ht]
+     \centering
+     \caption{F1-score result using normalized of removal features edges implemented in several classification models  }
+     \label{F1 of perturbation normalized data}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l|l|l|l|l| }
+ \hline
+ \multicolumn{8}{|l|}{\textcolor{blue}{\textbf{F1 in Normalized of Removal Edges Data Patients}}}\\
+ \hline
+      \textbf{Classification Models:}     & \textbf{SVMl}  & \textbf{SVMnl}  & \textbf{GNB}   & \textbf{KNN}     & \textbf{DT}     & \textbf{RF}  & \textbf{GCNs}   \\[0.1 cm] \hline
+        \textbf{Feature Extraction:}      &  \textcolor{red}{Rank 2}        & \textcolor{red}{Rank 7}          & \textcolor{red}{Rank 5}         & \textcolor{red}{Rank 3}           & \textcolor{red}{Rank 4}          & \textcolor{red}{Rank 6}    &  \textcolor{red}{Rank 1}     \\[0.1 cm] \hline
+        Netpro2vecMetgraphs        &  0.962     &  0.878 &  0.848        & \textcolor{blue}{\textbf{0.962}}  &  0.918 &  0.896  &   \textcolor{blue}{\textbf{1}} \\[0.1 cm] \hline
+        Netpro2vecNDD      &   0.967 &  0.892    &   0.854   & \textcolor{blue}{\textbf{0.962}}  & 0.929  &  0.921  & 0.969 \\[0.1 cm] \hline
+        Netpro2vecTM1              & \textcolor{blue}{\textbf{0.977}}  & \textcolor{blue}{\textbf{0.915}} &  0.822   &   0.952      &  0.936      &  0.919  &  \textcolor{blue}{\textbf{1}}  \\[0.1 cm] \hline
+        Netpro2vecTM2     &   0.967    &   0.891   &  0.741 & 0.859 &  0.806  &   0.794   &  0.917  \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1   &  0.975     &    0.869    &     0.819     &  0.944  &  \textcolor{blue}{\textbf{0.937}}   &    0.861  &  0.976 \\[0.1 cm] \hline
+        Netpro2vecNDD+TM1&&&&&&&\\
+        +TM2             &    0.952     &    0.871    &   0.729     &  0.838  &  0.815   &  0.775      &   \\[0.1 cm] \hline
+        Graph2Vec      &  0.928   &   0.859      &   0.927  &    0.945   &   0.919   &   \textcolor{blue}{\textbf{0.927}} & 0.946  \\[0.1 cm] \hline
+        GL2Vec     &   0.928   &    0.876      & \textcolor{blue}{\textbf{0.929}}  &    0.935 &      0.927    &   0.922    & 0.969 \\[0.1 cm] \hline
+        FeatherGraph      &   0.676   &   0.666 &  0.503  &  0.702 &     0.630      &   0.666    &   0.724 \\[0.1 cm] \hline
+        
+    \end{tabular}}
+ \end{table}
+\end{document}

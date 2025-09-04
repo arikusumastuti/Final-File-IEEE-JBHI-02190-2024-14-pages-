@@ -1,0 +1,163 @@
+\documentclass[a4paper,fleqn]{article}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+\usepackage{pdflscape}
+\usepackage{xcolor}
+
+\begin{document}
+
+\begin{landscape}
+\section{Experiment 3: Original Vs Removed Edges }
+\textbf{Description:} Experiment 3 is conducted on statistical tests for original feature and removed edges.  
+\begin{enumerate}
+    \item  Subsection \ref{OrgVsRE} explains statistical tests for original feature and removed edges. The original data consists of Netpro2VecMetgraphs, Netpro2VecNDD, Netpro2VecTM1, Netpro2VecTM2, Netpro2VecNDD+TM1,  Netpro2VecNDD+TM1+TM2, Graph2Vec, GL2Vec, FeatherGraph, and SF. Meanwhile, the removed edges consists of features Netpro2VecMetgraphs, Netpro2VecNDD, Netpro2VecTM1, Netpro2VecTM2, Netpro2VecNDD+TM1,  Netpro2VecNDD+TM1+TM2, Graph2Vec, GL2Vec, FeatherGraph, and SF after randomly deleted 10\%\ edges.  
+    \item In this experiment we carry out statistical tests, including accuracy, precission, recall, and F1-score from all models-based graph embeddings.
+    \item Subsection \ref{OrgVsRE} presents Table \ref{tab: Accuracy result original Vs removal} until Table \ref{tab: F1-Score result original Vs removal} ilustrate the statistical test results mentioned.
+    \item Subsection \ref{plotOrgVsNRE} depicts visualizations of removal edges and Normalized removed edges based on the statistical tests result, that provides in  following Figure \ref{Accuracy oryVsRemoved} until Figure \ref{F1 oryVsRemoved}
+\end{enumerate} 
+\textbf{RESUME:}
+The comparison resume is based on the percentage difference of original feature compare to the removed edges. Rely on the accuracy, precision, recall, and F1-score, we describe the best and the lowest percentage difference as follow:
+\begin{enumerate}
+    \item The best percentage difference of accuracy are  GCNs and SVMl with percentage difference of original feature compare to the removed edges, that is about 0.000\%. Meanwhile maximum decreasing percentage difference of accuracy is in DT about 0.011\%, and maximum increasing   percentage difference of accuracy is in SVMnl about 0.014\%.
+    \item The best percentage difference of precisions are in GNB and SVMnl that is about 0.001\%, meanwhile remaining models show maximum increasing percentage difference of precision is in GCNs about 0.018\%. 
+    \item The best percentage difference of recall is found in GCNs that is about 0.000\%. Meanwhile the maximum percentage difference of recall about 0.015\% in DT 
+    \item The best percentage difference of F1-score are  found in GCNs and SVMl that is about 0.000\%. Otherwise the worst percentage difference of F1-score is in SVMnl about 0.021\%.
+\end{enumerate}
+\textbf{CONCLUSION}: Based on statistical tests analyzing the effect of the original features and removed edges, we conclude that the best-performing model is GCNs, followed by SVM (linear). GCNs is recommended as a robust model in the context of perturbation, demonstrating stability when randomly removed 10\% of edges in the features.
+\newpage
+\subsection{Original Vs Removed Edges}\label{OrgVsRE}
+    \begin{table}[!ht]
+        \centering
+        \caption{\textbf{Table between between Original and Removed Edges}}
+        \begin{subtable}[h]{0.8\textwidth}
+        \centering
+        \caption{Accuracy }
+        \label{tab: Accuracy result original Vs removal}
+        {\fontsize{5.5 pt}{0pt}\selectfont
+        \begin{tabular}{ |l|l|l|l|l| }
+        \hline
+        \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Accuracy}}}\\
+        \hline
+        \textbf{Rank} & \textbf{Models}     & \textbf{Original}  & \textbf{Removed Edges}  & \textbf{Percentage diff.} \\[0.1 cm] \hline
+        1	&GCNs	&1	    & 1	    &0,000  \\[0.1 cm] \hline
+        2	&SVMl	&0,97	&0,97	&0,000  \\[0.1 cm] \hline
+        3	&KNN	&0,965	&0,958	&-0,007 \\[0.1 cm] \hline
+        4	&DT	    &0,948	&0,938	&-0,011 \\[0.1 cm] \hline
+        5	&GNB	&0,935	&0,933	&-0,002 \\[0.1 cm] \hline
+        6	&RF	    &0,93	&0,933	&0,003  \\[0.1 cm] \hline
+        7	&SVMnl	&0,883	&0,895	&0,014  \\[0.1 cm] \hline
+        \end{tabular}}
+        \end{subtable}
+        \hfill
+        \begin{subtable}[h]{0.8\textwidth}
+        \centering
+        \caption{Precision }
+        \label{tab: Precision result result original Vs removal}
+        {\fontsize{5.5 pt}{0pt}\selectfont
+        \begin{tabular}{ |l|l|l|l|l| }
+        \hline
+        \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Precision }}}\\
+        \hline
+        \textbf{Rank} & \textbf{Models}     & \textbf{Original}  & \textbf{Removed Edges}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+        1	&GCNs	    &0,982	&1	    &0,018 \\[0.1 cm] \hline
+        2	&SVML	    &0,972	&0,974	&0,002\\[0.1 cm] \hline
+        3	&KNN	    &0,952	&0,956	&0,004\\[0.1 cm] \hline
+        4	&DT	        &0,951	&0,947	&-0,004\\[0.1 cm] \hline
+        5	&GNB/SVMnl	&0,945	&0,946	&0,001\\[0.1 cm] \hline
+        6	&RF/GNB	    &0,933	&0,936	&0,003\\[0.1 cm] \hline
+        7	&SVMnl/RF	&0,891	&0,895	&0,004\\[0.1 cm] \hline
+        \end{tabular}}
+        \end{subtable}
+        
+        \vspace{0.5 cm}
+        \begin{subtable}[h]{0.8\textwidth}
+        \centering
+        \caption{Recall}
+        \label{tab: Recall result original Vs removal}
+        {\fontsize{5.5 pt}{0pt}\selectfont
+        \begin{tabular}{ |l|l|l|l|l| }
+        \hline
+        \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Recall}}}\\
+        \hline
+        \textbf{Rank} & \textbf{Models}     & \textbf{Original}  & \textbf{Removed Edges} & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+        1	&GCNs	    &1	    &1	    &0,000 \\[0.1 cm] \hline
+        2	&KNN/SVMl	&0,965	&0,967	&0,002\\[0.1 cm] \hline
+        3	&SVMl/KNN	&0,949	&0,957	&0,008\\[0.1 cm] \hline
+        4	&DT	        &0,947	&0,933	&-0,015\\[0.1 cm] \hline
+        5	&GNB/SVMnl	&0,933	&0,931	&-0,002\\[0.1 cm] \hline
+        6	&RF/GNB	    &0,93	&0,931	&0,001\\[0.1 cm] \hline
+        7	&SVMnl/RF	&0,885	&0,897	&0,014\\[0.1 cm] \hline
+        \end{tabular}}
+        \end{subtable}
+        \hfill
+        \begin{subtable}[h]{0.8\textwidth}
+        \centering
+        \caption{F1-Score}
+        \label{tab: F1-Score result original Vs removal}
+        {\fontsize{5.5 pt}{0pt}\selectfont
+        \begin{tabular}{ |l|l|l|l|l| }
+        \hline
+        \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{F1}}}\\
+        \hline
+        \textbf{Rank} & \textbf{Models}     & \textbf{Original}  & \textbf{Removed Edges} & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+        1	&GCNs	    &1	    &1	    &0,000 \\[0.1 cm] \hline
+        2	&SVML	    &0,969	&0,969	&0,000 \\[0.1 cm] \hline
+        3	&KNN	    &0,965	&0,957	&-0,008\\[0.1 cm] \hline
+        4	&DT	        &0,947	&0,937	&-0,011\\[0.1 cm] \hline
+        5	&GNB/SVMnl	&0,932	&0,93	&-0,002\\[0.1 cm] \hline
+        6	&RF	        &0,929	&0,927	&-0,002\\[0.1 cm] \hline
+        7	&SVMnl	    &0,869	&0,887	&0,021 \\[0.1 cm] \hline
+        \end{tabular}}
+        \end{subtable}
+    \end{table}
+ 
+\newpage
+\subsection{Figure of Statistical Tests Result}\label{plotOrgVsNRE}
+
+\begin{figure}[!ht]
+\centering
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{Accuracy between Original and removed.png}
+    \caption{Accuracy}
+    \label{Accuracy oryVsRemoved}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{Precision between Original and removed.png}
+    \caption{Precision }
+    \label{Precision oryVsRemoved}
+    \end{subfigure}
+
+    % \vspace{0.2 cm}
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{recall 2.png}
+    \caption{Recall}
+    \label{Recall oryVsRemoved}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \includegraphics[width=10 cm, height=4cm]{F1 2.png}
+    \caption{F1-Score }
+    \label{F1 oryVsRemoved}
+    \end{subfigure}
+    \caption{\textbf{Plot between Original and Removed Edges}}
+    \label{oryVsRemoved}
+\end{figure}
+\end{landscape}
+
+\end{document}

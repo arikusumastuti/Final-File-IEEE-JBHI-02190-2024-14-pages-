@@ -1,0 +1,46 @@
+
+\documentclass[a4paper,fleqn]{ieeecolor}
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+\begin{figure}[htbp]
+    \centering
+    \begin{subfigure}[b]{0.45\textwidth}
+    \centering
+        \begin{tabular}{|l|l|l|}
+            \hline
+            \multicolumn{1}{|c|}{from} & \multicolumn{1}{c|}{to} & \multicolumn{1}{c|}{expression value} \\ \hline
+            m00503c                    & m01983c                 & 0.00000001                            \\ \hline
+            m03147s                    & m02959s                 & 0.21538372                            \\ \hline
+            m03147s                    & m03146s                 & 0.21538372                            \\ \hline
+            m02959s                    & m00241s                 & 0.184692                              \\ \hline
+            m02959s                    & m01820s                 & 0.184692                              \\ \hline
+        \end{tabular}
+        \caption{Metgraphs in ncol format for patient GTEX-11DXW-0006-SM-5NQ7Y}
+        %(a) Metgraphs in ncol format for patient GTEX-11DXW-0006-SM-5NQ7Y
+        \label{metgraphs}
+    \end{subfigure}\hfill
+    \begin{subfigure}[b]{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.5\linewidth, height=2.5cm]{plotnew.png}
+        \caption{\textit{Plots of one patient's metabolic network GTEX-11DXW-0006-SM-5NQ7Y.ncol}}
+        %(b) Plots of one patient's metabolic network GTEX-11DXW-0006-SM-5NQ7Y.ncol
+        \label{plotnew}
+    \end{subfigure}\\
+    %\caption{Batch Processing in Met2Graph to obtain Metgraph and Plot. (a) A snapshot metgraph for a patient which is consist of metabolic networks. Colomn from and to are two connected metabolite with expression values is rate of reactions by enzyme. we got 7979 rows metgraph from Liver-pancreas xml and 8316 from T2DM xml. (b) Plot is a visualisation of metgraph}\\
+    
+    \label{fig:keseluruhan}
+\end{figure}
+\textbf{Figure 3a.} Batch Processing in Met2Graph to obtain Metgraph and Plot. (a) A snapshot metgraph for a patient which is consist of metabolic networks. Colomn from and to are two connected metabolite with expression values is rate of reactions by enzyme. we got 7979 rows metgraph from Liver-pancreas xml and 8316 from T2DM xml. (b) Plot is a visualisation of metgraph
+\end{document}

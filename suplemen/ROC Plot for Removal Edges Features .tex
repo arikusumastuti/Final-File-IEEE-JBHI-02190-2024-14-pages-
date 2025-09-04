@@ -1,0 +1,163 @@
+\documentclass[a4paper,fleqn]{article}
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+
+\section{ROC Chart for the T2DM Original Removal Edges Feature Including Ranking Order}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_128 original perturb.png}
+         \caption{KNN/Rank 2}
+         \label{Rank 2 original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minMax_1_80_128 original perturb.png}
+         \caption{SVMl/Rank 3}
+         \label{Rank 3 original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_196 original perturb.png}
+         \caption{SVMnl/Rank 4}
+         \label{Rank 4 original perturbation}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_128 Original Perturb (2).png}
+         \caption{RF/Rank 5}
+         \label{Rank 5 original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_meanSum_2_80_128 Original Perturb.png}
+         \caption{GNB/Rank 6}
+         \label{Rank 6 original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_2_80_128 Original Perturb.png}
+         \caption{DT/Rank 7}
+         \label{Rank 7 original perturbation}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+
+\section{ROC Chart for the non-T2DM Original Removal Edges Feature Including Ranking Order}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_1_80_196 Original Perturb.png}
+         \caption{SVMnl/Rank 2}
+         \label{Rank 2 non-T2DM original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_2_80_128 Original Perturb.png}
+         \caption{SVMl/Rank 3}
+         \label{Rank 3 non-T2DM original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_2_80_128 RF Ori Perturb.png}
+         \caption{RF/Rank 4}
+         \label{Rank 4 non-T2DM original perturbation}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minMax_1_80_128 DT Ori Perturb.png}
+         \caption{DT/Rank 5}
+         \label{Rank 5 non-T2DM original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_meanSum_2_80_196 KNN Ori Perturb.png}
+         \caption{KNN/Rank 6}
+         \label{Rank 6 non-T2DM original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_1_80_64 GNB Ori Perturb.png}
+         \caption{GNB/Rank 7}
+         \label{Rank 7 non-T2DM original perturbation}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+\newpage
+
+\section{ROC Chart for the Healthy Original Removal Edges Feature Including Ranking Order}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minSum_1_80_196 SVMl Ori Perturb Healt.png}
+         \caption{SVMl/Rank 2}
+         \label{Rank 2 Healthy original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minSum_2_80_196 DT Ori Perturb Healthy.png}
+         \caption{DT/Rank 3}
+         \label{Rank 3 Healthy original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_meanSum_2_80_128 KNN Ori Perturb Health.png}
+         \caption{KNN/Rank 4}
+         \label{Rank 4 Healthy original perturbation}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_meanSum_2_80_196 GNB Ori Perturb Health.png}
+         \caption{GNB/Rank 5}
+         \label{Rank 5 Healthy original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_meanSum_2_80_196 SVMnl Ori Perturb Health.png}
+         \caption{SVMnl/Rank 6}
+         \label{Rank 6 Healthy original perturbation}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minSum_1_80_64 RF Ori Perturb Health.png}
+         \caption{RF/Rank 7}
+         \label{Rank 7 Healthy original perturbation}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+   
+\end{document}

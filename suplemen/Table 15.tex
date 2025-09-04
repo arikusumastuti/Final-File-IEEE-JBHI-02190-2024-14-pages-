@@ -1,0 +1,169 @@
+\documentclass[a4paper,fleqn]{article}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+\usepackage{pdflscape}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{subcaption}
+
+\begin{document}
+\begin{landscape}
+    
+% \end{landscape}
+\section{Experiment 1: Before Perturbation (Experiment on Feature Data without Removal Edges)}
+\textbf{DESCRIPTION:} Experiment I is conducted on statistical tests between original data and normalized feature data.
+\begin{enumerate}
+    \item Subsection \ref{originalVsNormalized} explains statistical tests for classification based the original feature compare to normalized feature. The original feature consists of Netpro2VecMetgraphs, Netpro2VecNDD, Netpro2VecTM1, Netpro2VecTM2, Netpro2VecNDD+TM1,  Netpro2VecNDD+TM1+TM2, Graph2Vec, GL2Vec, FeatherGraph, and SF as our graph embeddings schemes. Meanwhile, normalized feature data refers to all original features data that have been normalized using the min-max method, ensuring that feature values fall within the interval [0,1].
+    \item In this experiment, we implement both groups of graph embeddings in classification models and evaluate their performance through statistical tests, including accuracy, precision, recall, and F1-score from all models-based graph embeddings. 
+    \item Following Table \ref{tab: accuracy result before removal edges} until Table \ref{tab: f1-score result before removal edges} ilustrate the test results.
+    \item Section \ref{figure originalVsnormlzd} presents Figure \ref{fig:Accuracy result original Vs normalized} until Figure \ref{fig:F1 result original Vs normalized} as visualization of the statistical test results 
+\end{enumerate}
+\textbf{RESUME:}
+The comparison resume is based on the percentage difference of the original features compare to the normalized features. Rely on the accuracy, precision, recall, and F1-score, we describe the best and the lowest percentage difference as follow:
+\begin{enumerate}
+    \item The best percentage difference of accuracies are in GCNs, DT, GNB, and RF with percentage difference of original compare to their normalized feature, that is about 0.000\%. Meanwhile the lowest is in non linear SVM (SVMnl), that is about 0.051\%.
+    \item The best percentage difference of precision is in DT, that is about 0.000\%, meanwhile the lowest is in SVMnl, that is about 0.047\%.
+    \item The best recall are in GCNs and DT, that is about 0.000\%, meanwhile the lowest is in SVMnl, that is about 0.051\%.
+    \item The best percentage difference of F1-score are in GCNs and DT, that is about 0.000\%, meanwhile the lowest score is in SVMnl, that is about 0.069\%.
+\end{enumerate}
+\textbf{CONCLUSION}: Based on the statistical tests,analyzing the effect of normalized features compared to the original features, we conclude that the best-performing model is DT, achieving 0.000\% accuracy, precision, recall, and F1-score. This is followed by GCNs, which also maintain 0.000\% accuracy, recall, and F1-score, except for precision, which shows a slight variation of 0.018\%.  
+
+% \begin{landscape}
+\newpage
+\subsection{Classification based Original Vs Normalized Features}\label{originalVsNormalized}
+\begin{table}[!ht]
+    \caption{\textbf{Comparison between Original and Normalized Features}}
+    \label{tab:temps}
+    \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{Accuracy}}
+     \label{tab: accuracy result before removal edges}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l|l| }
+ \hline
+ \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Accuracy}}}\\
+ \hline
+      \textbf{Rank} & \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+       1& GCNs	&1	    &1	    &0,000 \\[0.1 cm] \hline
+       2& SVML	&0.97	&0.98   &0,010 \\[0.1 cm] \hline
+       3& KNN	&0.965	&0.968	&0,003 \\[0.1 cm] \hline
+       4& DT	&0.948	&0.948	&0,000 \\[0.1 cm] \hline
+       5& GNB	&0.935	&0.935	&0,000 \\[0.1 cm] \hline
+       6& RF	&0.93	&0.93	&0,000 \\[0.1 cm] \hline
+       7& SVMnl&0.883	&0.928	&0,051 \\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+    \hfill
+    \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{Precision} }
+     \label{tab: precision result before removal edges}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+    \begin{tabular}{ |l|l|l|l|l| }
+    \hline
+    \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Precision}}}\\
+    \hline
+      \textbf{Rank} &\textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage diff.}      \\[0.1 cm] \hline
+        1   & GCNs	    &0.982  &1	    &0,018\\[0.1 cm] \hline
+        2   & SVML  	&0.972  &0,982	&0,010 \\[0.1 cm] \hline
+        3   & KNN	    &0.952	&0.972	&0,021 \\[0.1 cm] \hline
+        4   & GNB/SVMnl	&0.951	&0.951	&0,000 \\[0.1 cm] \hline
+        5   & RF/GNB	&0.945	&0.948	&0,003 \\[0.1 cm] \hline
+        6   & RF	    &0.933	&0.945	&0,013 \\[0.1 cm] \hline
+        7   & SVMnl/RF	&0.891	&0.933	&0,047 \\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+    
+    \vspace{0.5 cm}
+    \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{Recall} }
+     \label{tab: Recall result before removal edges}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+    \begin{tabular}{ |l|l|l|l|l| }
+    \hline
+    \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{Recall}}}\\
+    \hline
+      \textbf{Rank}&\textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+        1& GCNs	& 1	    & 1	    &0,000 \\[0.1 cm] \hline
+        2& KNN	& 0.965	& 0.979	&0,015 \\[0.1 cm] \hline
+        3& SVML	& 0.949 & 0.967	&0,019 \\[0.1 cm] \hline
+        4& DT	& 0.947	& 0.947	&0.000 \\[0.1 cm] \hline
+        5& GNB	& 0.933	& 0.945 &0,013 \\[0.1 cm] \hline
+        6& RF	& 0.93	& 0.933	&0,003 \\[0.1 cm] \hline
+        7& SVMnl& 0.855	& 0.93	&0,051 \\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+    \hfill
+    \begin{subtable}[h]{0.8\textwidth}
+     \centering
+     \caption{\textbf{F1-Score } }
+     \label{tab: f1-score result before removal edges}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+    \begin{tabular}{ |l|l|l|l|l| }
+    \hline
+    \multicolumn{5}{|l|}{\textcolor{blue}{\textbf{F1-Score}}}\\
+    \hline
+     \textbf{Rank}& \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage diff.}    \\[0.1 cm] \hline
+      1&  GCNs	& 1	    & 1	    & 0.000 \\[0.1 cm] \hline
+      2&  SVML	& 0,969	& 0,98	& 0,011 \\[0.1 cm] \hline
+      3&  KNN	    & 0,965	& 0,967	& 0,002 \\[0.1 cm] \hline
+      4&  DT	    & 0,947	& 0,947 & 0,000 \\[0.1 cm] \hline
+      5&  GNB     & 0,932	& 0,945	& 0,014 \\[0.1 cm] \hline
+      6&  RF	    & 0,929 & 0,932	& 0,003 \\[0.1 cm] \hline
+      7&  SVMNL   & 0,869	& 0,929	& 0,069\\[0.1 cm] \hline
+    \end{tabular}}
+    \end{subtable}
+ \end{table}
+% \end{landscape}
+
+ \newpage
+ \subsection{Figure of Statistical Tests Result}\label{figure originalVsnormlzd}
+
+\begin{figure}[!ht]
+    \centering
+    \begin{subfigure}[b]{0.6\textwidth}
+        \centering
+        \includegraphics[width=10 cm, height=4cm]{Original and Normalized.png}
+        \caption{Accuracy}
+        \label{fig:Accuracy result original Vs normalized}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\textwidth}
+        \centering
+        \includegraphics[width=10 cm, height=4cm]{Precision between Original and Normalized.png}
+        \caption{Precision }
+        \label{fig:Precision result original Vs normalized}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    \begin{subfigure}[b]{0.6\textwidth}
+        \centering
+        \includegraphics[width=10 cm, height=4cm]{recall between original and normalized1.png}
+        \caption{Recall }
+        \label{fig:Recall result original Vs normalized}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\textwidth}
+        \centering
+        \includegraphics[width=10 cm, height=4cm]{F1-score between original and normalized1.png}
+        \caption{F1-Score}
+        \label{fig:F1 result original Vs normalized}
+    \end{subfigure}
+    \caption{Plot between Original and Normalized Feature}
+    \label{fig:experimen 1}
+\end{figure}
+\end{landscape}
+
+\end{document}

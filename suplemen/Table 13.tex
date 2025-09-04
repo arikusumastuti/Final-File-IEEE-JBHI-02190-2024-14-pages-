@@ -1,0 +1,109 @@
+\documentclass[a4paper,fleqn]{article}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+\usepackage{pdflscape}
+\usepackage{xcolor}
+
+\begin{document}
+%TABEL 3a ACCURACY
+
+%\textbf{Table 7a}: \textbf{Accuracy Ranking with Underlying Features} 
+\begin{landscape}
+\textcolor{blue}{\textbf{Table 13a:Accuracy Ranking for Perturbation with Normalized Features Data}}
+%\vspace{0.3 cm}
+% \begin{table}[]
+\centering
+%\caption{Recomendation Model and graph embedding based on accuracy rank}
+\label{recomendation}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\multicolumn{1}{|c|}{\textbf{\begin{tabular}[c]{@{}c@{}}Classification \\ Models\end{tabular}}} & \textbf{\begin{tabular}[c]{@{}c@{}}Ranking \\ Order\end{tabular}} & \textbf{\begin{tabular}[c]{@{}c@{}}Underlying Graph \\ within 400 Normalized Patient data\end{tabular}} & \multicolumn{1}{l|}{\textbf{Scheme}} & \multicolumn{1}{l|}{\textbf{Treshold}} & \multicolumn{1}{l|}{\textbf{Dimension}}           \\ \hline
+\textbf{GCN}                                                                             & 1                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecMetgraphs\\ Netpro2VecTM1\end{tabular}                                                                                     & \begin{tabular}[c]{@{}c@{}}meanSum\\ minMax\end{tabular}                              & \begin{tabular}[c]{@{}c@{}}2\_80\\1\_80 \end{tabular}                                & \begin{tabular}[c]{@{}c@{}}128\\128\end{tabular}                                               \\ \hline
+\textbf{SVM Linear (SVMl)}                                                                             & 2                                                                 & Netpro2VecTM1                                                                                  & minSum                              & 1\_80                                 & 196                                              \\ \hline
+\textbf{KNN}                                                                                    & 3                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecMetgraphs\\ Netpro2VecNDD\end{tabular}                       & minMax                               & \begin{tabular}[c]{@{}c@{}} 1\_80\\ 1\_80 \end{tabular}                                 & \begin{tabular}[c]{@{}c@{}}196\\196\end{tabular}                                               \\ \hline
+\textbf{Decission Tree (DT)}                                                                    & 4                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecTM1\\Netpro2VecNDD+TM1\end{tabular}                                                                               & \begin{tabular}[c]{@{}c@{}}minSum\\minMax\end{tabular}                               & \begin{tabular}[c]{@{}c@{}}2\_80\\2\_80\end{tabular}                                  & \begin{tabular}[c]{@{}c@{}}196\\196\end{tabular}                                               \\ \hline
+\textbf{Gaussian Naive Bayes (GNB)}                                                             & 5                                                                 & GL2Vec                                                                                            & minSum                              & 1\_80                                  & 196                                               \\ \hline
+\textbf{Random Forest (RF)}                                                                     & 6                                                                 & Netpro2VecMetgraphs                                                                               & minSum                               & 1\_80                                  & 64                                               \\ \hline
+\textbf{SVM Non Linear (SVMnl)}                                                                         & 7                                                                 & Netpro2VecTM1                                                                                     & minMax                               & 2\_80                                  & 196 \\ \hline
+\end{tabular}
+% \end{table}
+\vspace{1 cm}
+\\
+\newpage
+\textcolor{blue}{\textbf{Table 13b: Precision Ranking for Perturbation with Normalized Features Data}} 
+%\vspace{0.3 cm}
+% \begin{table}[]
+\centering
+%\caption{Recomendation Model and graph embedding based on accuracy rank}
+\label{recomendation}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\multicolumn{1}{|c|}{\textbf{\begin{tabular}[c]{@{}c@{}}Classification \\ Models\end{tabular}}} & \textbf{\begin{tabular}[c]{@{}c@{}}Ranking \\ Order\end{tabular}} & \textbf{\begin{tabular}[c]{@{}c@{}}Underlying Graph \\ within 400 Normalized Patient Data\end{tabular}} & \multicolumn{1}{l|}{\textbf{Scheme}} & \multicolumn{1}{l|}{\textbf{Treshold}} & \multicolumn{1}{l|}{\textbf{Dimension}}           \\ \hline
+\textbf{GCN}                                                                             & 1                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2Metgraphs\\ Netpro2TM1\end{tabular}                                                                                    & \begin{tabular}[c]{@{}c@{}}meanSum\\minMax\end{tabular}                               & \begin{tabular}[c]{@{}c@{}}2\_80\\1\_80 \end{tabular}                                & \begin{tabular}[c]{@{}c@{}}64\\64\end{tabular}                                               \\ \hline
+\textbf{SVM Linear (SVMl)}                                                                             & 2                                                                 & Netpro2VecTM1                                                                                     & minSum                               & 1\_80                                  & 196                                              \\ \hline
+\textbf{KNN}                                                                                    & 3                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecMetgraphs\\ Netpro2VecNDD \end{tabular}                     & \begin{tabular}[c]{@{}c@{}}minMax\\minMax \end{tabular}                              & \begin{tabular}[c]{@{}c@{}}1\_80 \\ 1\_80 \end{tabular}                                & \begin{tabular}[c]{@{}c@{}}196\\196 \end{tabular}                                              \\ \hline
+\textbf{Gaussian Naive Bayes (GNB}                                                                    & 4                                                                 & GL2Vec                                                                               & minSum                               & 1\_80                                  & 196                                               \\ \hline
+\textbf{Decision Tree (DT)}                                                             & 5                                                                 & Netpro2VecTM1                                                                                            & minSum                              & 2\_80                                  & 196                                               \\ \hline
+\textbf{Random Forest (RF)}                                                                     & 6                                                                 & GL2Vec                                                                               & mInSum                               & 1\_80                                & 64                                               \\ \hline
+\textbf{SVM Non Linear (SVMnl)}                                                                         & 7                                                                 & Netpro2VecTM1                                                                                     & minMax                               & 2\_80                                & 196 \\ \hline
+\end{tabular}
+
+%\vspace{0.05 cm}
+\newpage
+\textcolor{blue}{\textbf{Table 13c:Recall Ranking for Perturbation with Normalized Features Data}} 
+%\vspace{0.3 cm}
+% \begin{table}[]
+\centering
+%\caption{Recomendation Model and graph embedding based on accuracy rank}
+\label{recomendation}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\multicolumn{1}{|c|}{\textbf{\begin{tabular}[c]{@{}c@{}}Classification \\ Models\end{tabular}}} & \textbf{\begin{tabular}[c]{@{}c@{}}Ranking \\ Order\end{tabular}} & \textbf{\begin{tabular}[c]{@{}c@{}}Underlying Graph \\ within 400 Normalized Patient Data\end{tabular}} & \multicolumn{1}{l|}{\textbf{Scheme}} & \multicolumn{1}{l|}{\textbf{Treshold}} & \multicolumn{1}{l|}{\textbf{Dimension}}           \\ \hline
+\textbf{GCN}                                                                             & 1                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecMetgrahs\\Netpro2VecTM1 \end{tabular}                                                                                    & \begin{tabular}[c]{@{}c@{}}meanSum \\minMax  \end{tabular}                           & \begin{tabular}[c]{@{}c@{}}2\_80\\1\_80 \end{tabular}                               & \begin{tabular}[c]{@{}c@{}}128\\128\end{tabular}                                               \\ \hline
+\textbf{SVM Linear (SVMl)}                                                                             & 2                                                                 & Netpro2VecNDD+TM1                                                                                     & minSum                               & 1\_80                                  & 196                                               \\ \hline
+\textbf{KNN}                                                                                    & 3                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecMetgraphs\\ Netpro2VecNDD\end{tabular}                     & \begin{tabular}[c]{@{}c@{}}minMax\\minMax\end{tabular}                               & \begin{tabular}[c]{@{}c@{}}1\_80 \\1\_80 \end{tabular}                                & \begin{tabular}[c]{@{}c@{}}196\\196 \end{tabular}                                              \\ \hline
+
+\textbf{Decission Tree (DT)}                                                                    & 4                                                                 &  Netpro2VecNDD+TM1                                                                             & minMax                               & 2\_80                                  & 196                                               \\ \hline
+\textbf{Gaussian Naive Bayes (GNB)}                                                             & 5                                                                 & Netpro2VecTM1                                                                                            & minSum                              & 1\_80                                  & 196                                               \\ \hline
+\textbf{Random Forest (RF)}                                                                     & 6                                                                 & Graph2Vec                                                                               & minSum                               & 1\_80                                  & 64                                              \\ \hline
+\textbf{SVM Non Linear (SVMnl)}                                                                         & 7                                                                 & Netpro2VecTM1                                                                                     & minMax                               & 2\_80                                  & 196 \\ \hline
+\end{tabular}
+
+\vspace{0.2 cm}
+
+
+\textcolor{blue}{\textbf{Table 13d:F1 Score Ranking for Perturbation with Normalized Features Data}} 
+%\vspace{0.3 cm}
+% \begin{table}[]
+\centering
+%\caption{Recomendation Model and graph embedding based on accuracy rank}
+\label{recomendation}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\multicolumn{1}{|c|}{\textbf{\begin{tabular}[c]{@{}c@{}}Classification \\ Models\end{tabular}}} & \textbf{\begin{tabular}[c]{@{}c@{}}Ranking \\ Order\end{tabular}} & \textbf{\begin{tabular}[c]{@{}c@{}}Underlying Graph \\ within 400 Normalized Patient Data\end{tabular}} & \multicolumn{1}{l|}{\textbf{Scheme}} & \multicolumn{1}{l|}{\textbf{Treshold}} & \multicolumn{1}{l|}{\textbf{Dimension}}           \\ \hline
+\textbf{GCN}                                                                             & 1                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2vecMetgraphs\\Netpro2vecTM1\end{tabular}                                                                                     & \begin{tabular}[c]{@{}c@{}}meanSum\\minMax\end{tabular}                             & \begin{tabular}[c]{@{}c@{}}2\_80\\1\_80\end{tabular}                                & \begin{tabular}[c]{@{}c@{}}128\\128 \end{tabular}                                              \\ \hline
+\textbf{SVM Linear (SVMl)}                                                                             & 2                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecMetgraph\\Netpro2VecNDD\end{tabular}                                                                                     & \begin{tabular}[c]{@{}c@{}}minMax\\minMax\end{tabular}                               & \begin{tabular}[c]{@{}c@{}}1\_80\\1\_80\end{tabular}                                  & \begin{tabular}[c]{@{}c@{}}196\\196\end{tabular}                                               \\ \hline
+\textbf{KNN}                                                                                    & 3                                                                 & \begin{tabular}[c]{@{}c@{}}Netpro2VecMetgraphs\\Netpro2VecNDD\end{tabular}                       & \begin{tabular}[c]{@{}c@{}}minMax\\minMax \end{tabular}                              & \begin{tabular}[c]{@{}c@{}}1\_80\\ 1\_80 \end{tabular}                                & \begin{tabular}[c]{@{}c@{}}196 \\196 \end{tabular}                                             \\ \hline
+\textbf{Decission Tree (DT)}                                                                    & 4                                                                 & Netpro2VecNDD+TM1                                                                               & minSum                               & 2\_80                                  & 196                                               \\ \hline
+\textbf{Gaussian Naive Bayes (GNB)}                                                             & 5                                                                 & Netpro2VecTM1                                                                                            & meanSum                              & 1\_80                                  & 196                                               \\ \hline
+\textbf{Random Forest (RF)}                                                                     & 6                                                                 & GL2Vec                                                                               & minSum                               & 1\_80                                  & 64                                               \\ \hline
+\textbf{SVM Non Linear (SVMnl)}                                                                         & 7                                                                 & Netpro2VecTM1                                                                                     & minMax                             & 2\_80                                 & 196
+\\ \hline
+
+\end{tabular} 
+
+\end{landscape}
+
+
+\end{document}

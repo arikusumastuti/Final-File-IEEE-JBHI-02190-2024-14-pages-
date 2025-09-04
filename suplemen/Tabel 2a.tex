@@ -1,0 +1,37 @@
+\documentclass[a4paper,fleqn]{ieeecolor}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+%TABEL 2
+\textbf{Table 2}: Number of genes, nodes, and edges per graph stored in ncol format 
+ % \begin{table}[h]
+     \centering
+     % \caption{\label{label.metnet} Number of genes, nodes, and edges per graph stored in ncol format}
+     (* in tracking)
+    \begin{tabular}{ |l|l|l|l|l|l|l| }
+  \hline
+  \multicolumn{4}{|c|}{\textbf{T2DM xml}} & \multicolumn{3}{c|}{\textbf{Liver-pancreas xml}}\\
+  \hline
+    \textbf{Graph Type}    & \textbf{Genes} & \textbf{Nodes}  & \textbf{Edges}  & \textbf{Genes} & \textbf{Nodes} & \textbf{Edges} \\ \hline
+  MG          &  *    & 3890 & 8316 & * & 3856 & 7979 \\ \hline
+  NDD         &  *    & 3890 & 8316 & * & 3856 & 7979 \\ \hline
+  TM1         &  *    & 3890 & 8316 & * & 3856 & 7979 \\ \hline
+  TM2         &  *    & 3442 & 55008 & * & 3458 & 36139 \\ \hline
+  NDD+TM1     &  *    & 3890 & 8316 & * & 3856 & 7979 \\ \hline
+  NDD+TM1+TM2 &  *    & 3890 & 63324 & * & 3856 & 44118 \\ \hline
+   \end{tabular}
+   % \end{table}
+\end{document}
+

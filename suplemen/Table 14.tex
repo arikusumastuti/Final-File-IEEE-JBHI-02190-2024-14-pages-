@@ -1,0 +1,281 @@
+\documentclass[a4paper,fleqn]{article}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+\usepackage{pdflscape}
+\usepackage{xcolor}
+
+\begin{document}
+
+\section{Experiment I: The percentage change between the original and normalized Features Patients Data (Before Perturbation)}
+
+\begin{table}[!ht]
+     \centering
+     \caption{Accuracy Before Removal Edges }
+     \label{tab: accuracy result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Accuracy}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{percentage(\%\ )}    \\[0.1 cm] \hline
+        GCNs	&1	&1	&0.000 \\[0.1 cm] \hline
+        SVML	&0.97	&0.98&	1.031 \\[0.1 cm] \hline
+        KNN	&0.965	&0.968	&0.311 \\[0.1 cm] \hline
+        DT	&0.948	&0.948	&0.000 \\[0.1 cm] \hline
+        GNB	&0.935	&0.935	&0.000 \\[0.1 cm] \hline
+        RF	&0.93	&0.93	&0.000 \\[0.1 cm] \hline
+        SVMnl	&0.883	&0.928	&5.096 \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+\vspace{0.3 cm}
+
+\begin{table}[!ht]
+     \centering
+     \caption{Precision Before Removal Edges }
+     \label{tab: precision result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Precision}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}      \\[0.1 cm] \hline
+        GCNs	&0.982&	1	&1.833 \\[0.1 cm] \hline
+        SVML	&0.972&	0,982	&1.029 \\[0.1 cm] \hline
+        KNN	&0.952	&0.972	&2.101 \\[0.1 cm] \hline
+        GNB/SVMnl	&0.951	&0.951	&0,000 \\[0.1 cm] \hline
+        RF/GNB	&0.945	&0.948	&0.317 \\[0.1 cm] \hline
+        RF	&0.933	&0.945	&1.286 \\[0.1 cm] \hline
+        SVMnl/RF	&0.891	&0.933	&4.714  \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+\vspace{0.3 cm}
+\begin{table}[!ht]
+     \centering
+     \caption{Recall Before Removal Edges }
+     \label{tab: Recall result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Recall}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        GCNs	&1	&1	&0,000 \\[0.1 cm] \hline
+        KNN	&0.965	&0.979	&1.451 \\[0.1 cm] \hline
+        SVML	&0.949&	0.967	&1.897 \\[0.1 cm] \hline
+        DT	&0.947	&0.947	&0.000 \\[0.1 cm] \hline
+        GNB	&0.933	&0.945&	1.286 \\[0.1 cm] \hline
+        RF	&0.93	&0.933	&0.323 \\[0.1 cm] \hline
+        SVMnl&	0.855	&0.93	&5.085 \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+\vspace{0.3 cm}
+\begin{table}[!ht]
+     \centering
+     \caption{F1-Score  Before Removal Edges }
+     \label{tab: f1 result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{F1-Score}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        GCNs	&1	&1	&0.000 \\[0.1 cm] \hline
+        SVML	&0,969	&0,98	&1,135 \\[0.1 cm] \hline
+        KNN	&0,965	&0,967	&0,207 \\[0.1 cm] \hline
+        DT	&0,947	&0,947&	0,000 \\[0.1 cm] \hline
+        GNB&	0,932	&0,945	&1,395 \\[0.1 cm] \hline
+        RF	&0,929&	0,932	&0,323 \\[0.1 cm] \hline
+        SVMNL&	0,869	&0,929	&6,904 \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+
+\newpage
+\section{Experiment II: The percentage change between the removal edges and normalized removal Edges Features Patients}
+\vspace{0.3 cm}
+   \begin{table}[!ht]
+     \centering
+     \caption{Accuracy After Removal Edges }
+     \label{tab: accuracy result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Accuracy}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        GCNs	&1	&1	&0.000 \\[0.1 cm] \hline
+        SVML	&0.97	&0.978	&0.825 \\[0.1 cm] \hline
+        KNN	&0.958	&0.963&	0.522 \\[0.1 cm] \hline
+        DT	&0.938	&0.938&	0.000 \\[0.1 cm] \hline
+        RF/GNB	&0.933&	0.935	&0.214 \\[0.1 cm] \hline
+        GNB/RF	&0.933&	0.933	&0.000 \\[0.1 cm] \hline
+        SVMnl	&0.895	&0.918	&2.570 \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+ 
+\vspace{0.3 cm}
+    \begin{table}[!ht]
+     \centering
+     \caption{Precision After Removal Edges}
+     \label{tab: precision result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Precision}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        GCNs	&1	&1	&0,000 \\[0.1 cm] \hline
+        SVML	&0,974	&0,979	&0,513 \\[0.1 cm] \hline
+        KNN	&0,956	&0,967	&1,151 \\[0.1 cm] \hline
+        GNB	&0,947	&0,947	&0,000 \\[0.1 cm] \hline
+        DT	&0,946	&0,946	&0,000 \\[0.1 cm] \hline
+        RF	&0,936	&0,936	&0,000 \\[0.1 cm] \hline
+        SVMnl	&0,895	&0,925	&3,352   \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+\vspace{0.3 cm}
+
+    \begin{table}[!ht]
+     \centering
+     \caption{Recall After Removal Edges}
+     \label{tab: recall result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Recall}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        GCNs&	1	&1	&0,000  \\[0.1 cm] \hline
+        SVML	&0.974	&0.979	&0.513 \\[0.1 cm] \hline
+        KNN	&0.956	&0.967	&1.151 \\[0.1 cm] \hline
+        GNB&	0.947	&0.947	&0,000 \\[0.1 cm] \hline
+        DT	&0.946	&0,946	&0.215 \\[0.1 cm] \hline
+        RF	&0.936	&0.936	&0.000 \\[0.1 cm] \hline
+        SVMnl	&0.895	&0.925	&3.352   \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+ \vspace{0.3 cm}
+    \begin{table}[!ht]
+     \centering
+     \caption{F1-Score After Removal Edges }
+     \label{tab: f1 result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{F1}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Removed Edges}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        GCNs	&1	    &1	    &0,000 \\[0.1 cm] \hline
+        SVML	&0,969	&0,969	&0,000 \\[0.1 cm] \hline
+        KNN     &0,957	&0,957	&0,000 \\[0.1 cm] \hline
+        DT	    &0,937	&0,937  &0,000 \\[0.1 cm] \hline
+        GNB	    &0,93	&0,93	&0,000 \\[0.1 cm] \hline
+        RF	    &0,927	&0,927	&0,000 \\[0.1 cm] \hline
+        SVMnl	&0,887	&0,887	&0,000 \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+ \newpage
+\section{Experiment III: Application in New Patients Data }
+
+\vspace{0.3 cm}
+\begin{table}[!ht]
+     \centering
+     \caption{accuracy result new patients }
+     \label{tab: accuracy result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Accuracy}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        SVM        &  0,971 &	0,981	& 1,030           \\[0.1 cm] \hline
+        KNN	&0,966	&0,977	&1,139\\[0.1 cm] \hline
+        RF	&0,959	&0,975	&1,668\\[0.1 cm] \hline
+        GNB	&0,958	&0,97	&1,253\\[0.1 cm] \hline
+        GCNs	&0,93	&0,957	&2,903\\[0.1 cm] \hline
+        SVMnl	&0,928	&0,955	&2,909 \\[0.1 cm] \hline
+        DT	&0,911	&0,928	&1,866    \\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+\vspace{0.3 cm}
+ \begin{table}[!ht]
+     \centering
+     \caption{precision result new patients }
+     \label{tab: precision result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Precision}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+
+        KNN	&0,975	&0,981	&0,615 \\[0.1 cm] \hline
+        SVML	&0,971	&0,978	&0,721 \\[0.1 cm] \hline
+        RF	&0,96	&0,977	&1,771\\[0.1 cm] \hline
+        GNB	&0,939	&0,971	&3,408\\[0.1 cm] \hline
+        SVMnl	&0,935	&0,958	&2,460\\[0.1 cm] \hline
+        GCNs	&0,933	&0,957	&2,572\\[0.1 cm] \hline
+        DT	&0,914	&0,934	&2,188\\[0.1 cm] \hline
+        
+    \end{tabular}}
+ \end{table}
+ 
+\vspace{0.3 cm}
+\begin{table}[!ht]
+     \centering
+     \caption{recall result new patients }
+     \label{tab: recall result}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{Recall}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        KNN &	0,974 &	0,981	& 0,719\\[0.1 cm] \hline
+        SVML&	0,97	&0,977	&0,722\\[0.1 cm] \hline
+        RF	&0,959	&0,975	&1,668\\[0.1 cm] \hline
+        GNB&	0,957	&0,97	&1,358\\[0.1 cm] \hline
+        GCNs	&0,929	&0,957	&3,014\\[0.1 cm] \hline
+        SVMnl&	0,927	&0,954	&2,913\\[0.1 cm] \hline
+        DT	&0,909	&0,928&	2,090\\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+\vspace{0.3 cm}
+  \begin{table}[!ht]
+     \centering
+     \caption{f1 result new patients }
+     \label{tab: F1}
+    {\fontsize{5.5 pt}{0pt}\selectfont
+   \begin{tabular}{ |l|l|l|l| }
+ \hline
+ \multicolumn{4}{|l|}{\textcolor{blue}{\textbf{F1}}}\\
+ \hline
+      \textbf{Models:}     & \textbf{Original}  & \textbf{Normalized}  & \textbf{Percentage(\%\ )}    \\[0.1 cm] \hline
+        KNN	&0,974	&0,981	&0,719\\[0.1 cm] \hline
+        SVML&0,97	&0,977	&0,722\\[0.1 cm] \hline
+        RF	&0,959	&0,975	&1,668\\[0.1 cm] \hline
+        GNB	&0,957	&0,97	&1,358\\[0.1 cm] \hline
+        GCNs&	0,929	&0,957	&3,014\\[0.1 cm] \hline
+        SVMnl	&0,927	&0,955	&3,020\\[0.1 cm] \hline
+        DT	&0,909	&0,927	&1,980\\[0.1 cm] \hline
+    \end{tabular}}
+ \end{table}
+
+\end{document}

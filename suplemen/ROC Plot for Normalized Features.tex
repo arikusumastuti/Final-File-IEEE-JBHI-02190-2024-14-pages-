@@ -1,0 +1,161 @@
+\documentclass[a4paper,fleqn]{article}
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+
+\section{ROC Chart for T2DM in Normalized Feature Including Ranking Order}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_196.png}
+         \caption{SVMl/Rank 2}
+         \label{Rank 2 T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_64 (1).png}
+         \caption{SVMnl/Rank 3}
+         \label{Rank 3 T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_128 (1).png}
+         \caption{KNN/Rank 4}
+         \label{Rank 4 T2DM normalized}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_minSum_1_80_64 (2).png}
+         \caption{RF/Rank 5}
+         \label{Rank 5 T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_meanSum_2_80_128.png}
+         \caption{GNB/Rank 6}
+         \label{Rank 6 T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_T2DM_400_meanSum_1_80_196.png}
+         \caption{DT/Rank 7}
+         \label{Rank 7 T2DM normalized}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\section{ROC Chart for non-T2DM in Normalized Feature Including Ranking Order}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_2_80_128 (2).png}
+         \caption{SVMnl/Rank 2}
+         \label{Rank 2 non-T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_2_80_128 normalized.png}
+         \caption{SVMl/Rank 3}
+         \label{Rank 3 non-T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_2_80_196 normalized.png}
+         \caption{RF/Rank 4}
+         \label{Rank 4 non-T2DM normalized}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minMax_1_80_128 normalized.png}
+         \caption{DT/Rank 5}
+         \label{Rank 5 non-T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minMax_2_80_128 normalized.png}
+         \caption{KNN/Rank 6}
+         \label{Rank 6 non-T2DM normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_NonT2DM_400_minSum_1_80_196 normalized.png}
+         \caption{GNB/Rank 7}
+         \label{Rank 7 non-T2DM normalized}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+\newpage
+
+ \section{ROC Chart for Healthy in Normalized Feature Including Ranking Order}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_meanSum_2_80_196 normalized.png}
+         \caption{KNN/Rank 2}
+         \label{Rank 2 Healthy normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minSum_2_80_196 normalized.png}
+         \caption{SVMl/Rank 3}
+         \label{Rank 3 Healthy normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minSum_1_80_64 normalized.png}
+         \caption{DT/Rank 4}
+         \label{Rank 4 Healthy normalized}
+     \end{subfigure}
+     \hfill
+     
+    \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minMax_1_80_128 normalized.png}
+         \caption{GNB/Rank 5}
+         \label{Rank 5 Healthy normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_meanSum_2_80_128 normalized.png}
+         \caption{SVMnl/Rank 6}
+         \label{Rank 6 Healthy normalized}
+     \end{subfigure}
+     % \hfill
+     \begin{subfigure}[b]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{ROC_Curve_for_Healthy_400_minMax_1_80_196 normalized.png}
+         \caption{RF/Rank 7}
+         \label{Rank 7 Healthy normalized}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}  
+\end{document}

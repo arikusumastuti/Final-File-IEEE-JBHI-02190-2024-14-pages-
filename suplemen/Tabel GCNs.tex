@@ -1,0 +1,1041 @@
+\documentclass[a4paper,fleqn]{article}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+\usepackage{pdflscape}
+\usepackage{xcolor}
+
+\begin{document}
+
+\begin{landscape}
+
+\textbf{Table 8.1}: \textbf{The T2DM Sensitivity and Specificity of GCNs with Several Feature Schemes}
+% \begin{table}[htbp]
+% \begin{table}[h]
+  \centering
+  % \caption{Table T2DM sensitivity and specitivity}
+  \label{sstv-spct}
+  
+  % \begin{subtable}[b]{1\textwidth}
+      %TABEL 3b
+\centering
+\begin{tabular}{ |l|l|l|l|l| }
+ \hline
+ \multicolumn{5}{|l|}{\textbf{T2DM Sensitivity}}\\
+ \hline
+               & \textbf{Original} & \textbf{Normalized}  & \textbf{Original Removal Edges}& \textbf{Normalized Removal Edges}\\ \hline
+ \textbf{Gene expression} &  &  & &  \\ \hline
+ Netpro2vecMetgraphs      & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}}& \textcolor{red}{\textbf{0.721}} \\ \hline
+ Netpro2vecNDD            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.993& 0.787 \\ \hline
+ Netpro2vecTM1            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.787& 0.882 \\ \hline
+ Netpro2vecTM2            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.882& 0.529 \\ \hline
+ Netpro2vecNDD+TM1        & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.993& 0.610 \\ \hline
+  Netpro2vecNDD+TM1+TM2   & \textcolor{blue}{\textbf{1}}     & \textcolor{blue}{\textbf{1}} & 0.771& 0.809 \\ \hline
+ Graph2Vec                & \textcolor{blue}{\textbf{1}}     & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.971}}  \\ \hline
+ GL2Vec                   & \textcolor{blue}{\textbf{1}}     & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}}& \textcolor{blue}{\textbf{1}} \\ \hline
+ FeatherGraph             & \textcolor{red}{\textbf{0,944}} & \textcolor{red}{\textbf{0,944}} & 0.833 & 0.833 \\ \hline
+ % SF                       &  &  & &  \\ \hline
+     \end{tabular}
+    % \caption{Sensitivity of T2DM result on 400 patients data}
+    \\
+    \textbf{(a) Sensitivity of the T2DM result in 400 patient's data within GCNs} \vspace{0.4 cm}
+    % \label{tab:T2DM sensitivity}
+  % \end{subtable}
+  % \hspace{1cm}
+  
+  % \begin{subtable}[b]{1\textwidth}
+  
+    \centering
+   \begin{tabular}{ |l|l|l|l|l| }
+ \hline
+ \multicolumn{5}{|l|}{\textbf{T2DM Specitivity}}\\
+ \hline
+   & \textbf{Original} & \textbf{Normalized}  & \textbf{Original Removal Edges}& \textbf{Normalized Removal Edges}\\ \hline
+ \textbf{Gene expression} &  &  & &  \\ \hline
+ Netpro2vecMetgraphs      & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{0.996}} & \textcolor{red}{\textbf{1}} \\ \hline
+ Netpro2vecNDD            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.996}} \\ \hline
+ Netpro2vecTM1            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{0.996}} & \textcolor{red}{\textbf{1}} \\ \hline
+ Netpro2vecTM2            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.905 & 0.992 \\ \hline
+ Netpro2vecNDD+TM1        & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.996}} \\ \hline
+Netpro2vecNDD+TM1+TM2     & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.966& 0.992 \\ \hline
+ Graph2Vec                & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.989}} \\ \hline
+ GL2Vec                   & \textcolor{red}{\textbf{0.955}} & \textcolor{red}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} \\ \hline
+ FeatherGraph             & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.955}} & 0.943& 0.992 \\ \hline
+ % SF                       &  &  & &  \\ \hline
+     \end{tabular}
+    % \caption{Specivitivity of T2DM result on 400 patients data}
+    \\
+    \textbf{(b) Specitivity of the T2DM result in 400 patient's data within GCNs} \label{tab:T2DM specitivity}
+  % \end{subtable}
+% \end{table}
+
+\textbf{Table 8.2}: \textbf{The Non T2DM Sensitivity and Specificity of GCNs with Several Feature Schemes}
+% \begin{table}[htbp]
+% \begin{table}[h]
+  \centering
+  % \caption{Table T2DM sensitivity and specitivity}
+  \label{sstv-spct}
+  
+  % \begin{subtable}[b]{1\textwidth}
+      %TABEL 3b
+\centering
+\begin{tabular}{ |l|l|l|l|l| }
+ \hline
+ \multicolumn{5}{|l|}{\textbf{Non T2DM Sensitivity}}\\
+ \hline
+                & \textbf{Original} & \textbf{Normalized}  & \textbf{Original Removal Edges}& \textbf{Normalized Removal Edges}\\ \hline
+ \textbf{Gene expression} &  &  & &  \\ \hline
+ Netpro2vecMetgraphs      & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.909}} & 0.924& 0.902 \\ \hline
+ Netpro2vecNDD            & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.909}} & 0.939&0.886  \\ \hline
+ Netpro2vecTM1            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0,871& 0.909 \\ \hline
+ Netpro2vecTM2            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0,795& 0.788 \\ \hline
+ Netpro2vecNDD+TM1        & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.909& 0.909 \\ \hline
+  Netpro2vecNDD+TM1+TM2   & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.773& 0.818 \\ \hline
+ Graph2Vec                & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.826& 0.977 \\ \hline
+ GL2Vec                   & \textcolor{red}{\textbf{0.909}} & \textcolor{red}{\textbf{1}} & 0.856& 0.992 \\ \hline
+ FeatherGraph             & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.902& 0.977 \\ \hline
+ % SF                       &  &  & &  \\ \hline
+     \end{tabular}
+    % \caption{Sensitivity of T2DM result on 400 patients data}
+    \\
+    \textbf{(a) Sensitivity of non T2DM result in 400 patient's data within GCNs} \vspace{0.3 cm}
+    % \label{tab:T2DM sensitivity}
+  % \end{subtable}
+  % \hspace{1cm}
+  
+  % \begin{subtable}[b]{1\textwidth}
+  
+    \centering
+   \begin{tabular}{ |l|l|l|l|l| }
+ \hline
+ \multicolumn{5}{|l|}{\textbf{Non T2DM Specitivity}}\\
+ \hline
+                & \textbf{Original} & \textbf{Normalized}  & \textbf{Original Removal Edges}& \textbf{Normalized Removal Edges}\\ \hline
+ \textbf{Gene expression} &  &  & &  \\ \hline
+ Netpro2vecMetgraphs      & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.970}} \\ \hline
+ Netpro2vecNDD            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.925}} \\ \hline
+ Netpro2vecTM1            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.996& 0.985 \\ \hline
+ Netpro2vecTM2            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.989& 0.977 \\ \hline
+ Netpro2vecNDD+TM1        & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.978& 0.974 \\ \hline
+  Netpro2vecNDD+TM1+TM2   & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.978& 0.993 \\ \hline
+ Graph2Vec                & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.978}} \\ \hline
+ GL2Vec                   & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} \\ \hline
+ FeatherGraph             & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.966}} & 0.963& 0.769  \\ \hline
+ % SF                       & 1 &  & &  \\ \hline
+     \end{tabular}
+    % \caption{Specivitivity of T2DM result on 400 patients data}
+    \\
+    \textbf{(b) Specitivity of the non T2DM result in 400 patient's data within GCNs} \label{tab:T2DM specitivity}
+  % \end{subtable}
+% \end{table}
+
+\textbf{Table 8.3}: \textbf{The Healthy Sensitivity and Specificity of GCNs with Several Feature Schemes}
+% \begin{table}[htbp]
+% \begin{table}[h]
+  \centering
+  % \caption{Table T2DM sensitivity and specitivity}
+  \label{sstv-spct}
+  
+  % \begin{subtable}[b]{1\textwidth}
+      %TABEL 3b
+\centering
+\begin{tabular}{ |l|l|l|l|l| }
+ \hline
+ \multicolumn{5}{|l|}{\textbf{Healthy Sensitivity}}\\
+ \hline
+                & \textbf{Original} & \textbf{Normalized}  & \textbf{Original Removal Edges}& \textbf{Normalized Removal Edges}\\ \hline
+ \textbf{Gene expression} &  &  & &  \\ \hline
+ Netpro2vecMetgraphs      & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} \\ \hline
+ Netpro2vecNDD            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} &  0.977\\ \hline
+ Netpro2vecTM1            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.992& 0.992 \\ \hline
+ Netpro2vecTM2            & \textcolor{red}{\textbf{0.909}} & \textcolor{red}{\textbf{1}} & 0.856 & 0.864 \\ \hline
+ Netpro2vecNDD+TM1        & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.985 & 0.970 \\ \hline
+  Netpro2vecNDD+TM1+TM2   & \textcolor{red}{\textbf{0.818}} & \textcolor{red}{\textbf{1}} & 0.939& 0.917  \\ \hline
+ Graph2Vec                & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.864 \\ \hline
+ GL2Vec                   & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} \\ \hline
+ FeatherGraph             & \textcolor{red}{\textbf{0,909}} & \textcolor{red}{\textbf{0.909}} & 0.909 & 0.727 \\ \hline
+ % SF                       &  &  & &  \\ \hline
+     \end{tabular}
+    \\
+    \textbf{(a) Sensitivity of the healthy result in 400 patient's data within GCNs}
+    \vspace{0.3 cm}
+  
+    \centering
+   \begin{tabular}{ |l|l|l|l|l| }
+ \hline
+ \multicolumn{5}{|l|}{\textbf{Healthy Specitivity}}\\
+ \hline
+                & \textbf{Original} & \textbf{Normalized}  & \textbf{Original Removal Edges}& \textbf{Normalized Removal Edges}\\ \hline
+ \textbf{Gene expression} &  &  & &  \\ \hline
+ Netpro2vecMetgraphs      & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.966}} & 0.966 & 0.925 \\ \hline
+ Netpro2vecNDD            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.996 & 0.873 \\ \hline
+ Netpro2vecTM1            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.907 & 0.881 \\ \hline
+ Netpro2vecTM2            & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.892 & 0.966 \\ \hline
+ Netpro2vecNDD+TM1        & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.970 & 0.769 \\ \hline
+  Netpro2vecNDD+TM1+TM2   & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.955 & 0.828 \\ \hline
+ Graph2Vec                & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & 0.981 & 0.929 \\ \hline
+ GL2Vec                   & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} & \textcolor{blue}{\textbf{1}} \\ \hline
+ FeatherGraph             & \textcolor{red}{\textbf{1}} & \textcolor{red}{\textbf{0.966}} & 0.965 & 0.993 \\ \hline
+ 
+     \end{tabular}
+    \\
+    \textbf{(b) Specitivity of the healthy result in 400 patient's data within GCNs}
+    \label{tab:T2DM specitivity}
+% \end{landscape}
+
+\section{ROC Charts for GCNs with the Original Features}
+\subsection{T2DM }
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minSum_2_80_196 Netpro2vecMetgraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{original1}
+     \end{subfigure}
+     \hfill     
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_128 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{original2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecTMI.png}
+         \caption{Netpro2vecTMI}
+         \label{original3}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{original4}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 NDD+TM1.png}
+         \caption{Netpro2vecNDD+TM1}
+         \label{original5}
+     \end{subfigure}
+     \hfill
+     
+     \begin{subfigure}[b]{0.39\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 NDD+TM1+TM2.png}
+         \caption{Netpro2VecNDD+TM1+
+         TM2}
+         \label{original6}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{original7}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{original8}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{original9}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{GCNs with original feature}
+\end{figure}
+\newpage
+\subsection{Non T2DM}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_64 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{nonT2DMoriginal1}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_64 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{nonT2DMoriginal2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_64Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{nonT2DMoriginal3}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_64Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{nonT2DMoriginal4}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_64Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+TM1}
+         \label{nonT2DMoriginal5}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.35\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_64 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{nonT2DMoriginal6}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_2_80_64 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{nonT2DMoriginal7}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_minSum_1_80_128 GL2Vec.png}
+         \caption{GL2Vec} 
+         \label{nonT2DMoriginal8}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Non-T2DM/ROC_Curve_for_NonT2DM_400_minSum_2_80_64 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{nonT2DMoriginal9}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+\newpage
+\subsection{Healthy}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{Healthyoriginal}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{Healthyorigina2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_196 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{Healthyorigina3}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_64 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{Healthyorigina4}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_64 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+TM1}
+         \label{Healthyorigina5}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.35\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_64 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{Healthyorigina6}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_meanSum_1_80_64 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{Healthyorigina7}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_64 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{Healthyorigina8}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Original/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_196 FeatherGraph.png}
+         \caption{FeatherGraph}
+         \label{Healthyorigina9}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{Healthy}
+\end{figure}
+
+\newpage
+\section{ROC Charts for GCNs with the Normalized Features}
+\subsection{T2DM}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minSum_2_80_128 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minSum_2_80_128 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minSum_2_80_128 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minSum_2_80_128 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minSum_2_80_128 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+ TM1}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minMax_1_80_196 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minMax_1_80_196 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minMax_1_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_64 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{fig:three sin x}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\newpage
+\subsection{Non-T2DM}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_1_80_196 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_1_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_2_80_196 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_2_80_196 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_196 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+ TM1}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_196 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_2_80_64 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_NonT2DM_400_minSum_1_80_128 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Non-T2DM/ROC_Curve_for_T2DM_400_minSum_2_80_196 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{fig:three sin x}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\newpage
+\subsection{Healthy}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_196 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_196 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+ TM1}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minSum_1_80_196 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minSum_1_80_196 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minSum_1_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized/Healthy/ROC_Curve_for_Healthy_400_minSum_1_80_64 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{fig:three sin x}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\newpage
+
+\section{ROC Charts for GCNs with the Original Removal Edges Features} %\textcolor{red}{Perbaiki bagian ini}} 
+\subsection{T2DM}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecMetGraphs.png }
+         \caption{Netpro2vecMetgraphs}
+         \label{original1}
+     \end{subfigure}
+     \hfill     
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{original2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{original3}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{original4}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+TM1}
+         \label{original5}
+     \end{subfigure}
+     \hfill
+     
+     \begin{subfigure}[b]{0.39\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2VecNDD+TM1+
+         TM2}
+         \label{original6}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{original7}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{original8}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_64 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{original9}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{GCNs with original feature}
+\end{figure}
+\newpage
+\subsection{Non-T2DM}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_1_80_128 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{original1}
+     \end{subfigure}
+     \hfill     
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_2_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{original2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{original3}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{original4}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+TM1}
+         \label{original5}
+     \end{subfigure}
+     \hfill
+     
+     \begin{subfigure}[b]{0.39\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2VecNDD+TM1+
+         TM2}
+         \label{original6}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{original7}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_1_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{original8}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_minSum_2_80_196 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{original9}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{GCNs with original feature}
+\end{figure}
+\newpage
+\subsection{Healthy}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_196 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{original1}
+     \end{subfigure}
+     \hfill     
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{original2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_196 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{original3}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{original4}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_196 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+TM1}
+         \label{original5}
+     \end{subfigure}
+     \hfill
+     
+     \begin{subfigure}[b]{0.39\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minSum_1_80_196 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2VecNDD+TM1+
+         TM2}
+         \label{original6}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_1_80_196 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{original7}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_1_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{original8}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.33\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_1_80_64 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{original9}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{GCNs with original feature}
+\end{figure}
+
+
+\newpage
+\section{ROC Chart of the Normalized Perturbation Features with All Parameters}
+\subsection{T2DM}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_128 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+ TM1}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/T2DM/ROC_Curve_for_T2DM_400_minMax_2_80_196 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{fig:three sin x}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\newpage
+\subsection{Non-T2DM}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_2_80_64 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_1_80_128 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_minMax_2_80_196 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_64 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+TM1}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Non-T2DM/ROC_Curve_for_NonT2DM_400_meanSum_2_80_128 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{fig:three sin x}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+
+\newpage
+\subsection{Healthy}
+\begin{figure}[!ht]
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecMetGraphs.png}
+         \caption{Netpro2vecMetgraphs}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecNDD.png}
+         \caption{Netpro2vecNDD}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_minMax_2_80_196 Netpro2vecTM1.png}
+         \caption{Netpro2vecTMI}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+    \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_64 Netpro2vecTM2.png}
+         \caption{Netpro2vecTM2}
+         \label{fig:y equals x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_64 Netpro2vecNDD+TM1.png}
+         \caption{Netpro2vecNDD+ TM1}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_196 Netpro2vecNDD+TM1+TM2.png}
+         \caption{Netpro2vecNDD+TM1+
+         TM2}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_196 Graph2Vec.png}
+         \caption{Graph2Vec}
+         \label{fig:three sin x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_196 GL2Vec.png}
+         \caption{GL2Vec}
+         \label{fig:five over x}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[b]{0.31\textwidth}
+         \centering
+         \includegraphics[width=\textwidth,height=4 cm]{ROC GCN Normalized Removal Edges/Healthy/ROC_Curve_for_Healthy_400_meanSum_2_80_128 FeatherGraph.png}
+         \caption{FeatheGraph}
+         \label{fig:three sin x}
+     \end{subfigure}
+        % \caption{Three simple graphs}
+        \label{fig:three graphs}
+\end{figure}
+\end{landscape}
+\end{document}

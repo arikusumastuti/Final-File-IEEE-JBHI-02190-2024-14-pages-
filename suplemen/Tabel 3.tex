@@ -1,0 +1,30 @@
+\documentclass[a4paper,fleqn]{ieeecolor}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+\textbf{Table 3}: Number of non-T2DM and Healthy patients from 7.345 total patients
+% \begin{table}[]
+\centering
+% \caption{Number of non-T2DM and Healthy patients from 7.345 total patients}
+\label{Result reclustering}
+\begin{tabular}{|c|lll|lll|}
+\hline
+\multirow{}{}{\textbf{\begin{tabular}[c]{@{}c@{}}Patients\\ Cluster\end{tabular}}} & \multicolumn{3}{c|}{\textbf{Treshold 1\_80}}                                                   & \multicolumn{3}{c|}{\textbf{Treshold 2\_80}}                                                   \\ \cline{2-7} 
+                                                                   & \multicolumn{1}{l|}{\textbf{minMax}} & \multicolumn{1}{l|}{\textbf{minSum}} & \textbf{meanSum} & \multicolumn{1}{l|}{\textbf{minMax}} & \multicolumn{1}{l|}{\textbf{minSum}} & \textbf{meanSum} \\ \hline
+\textbf{non-T2DM}                                                                    & \multicolumn{1}{l|}{349}                & \multicolumn{1}{l|}{326}          &  \multicolumn{1}{l|}{2.965}                & \multicolumn{1}{l|}{1.106}                & \multicolumn{1}{l|}{984}          &  \multicolumn{1}{l|}{6.603}                \\ \hline
+\textbf{Healthy}                                                                     & \multicolumn{1}{l|}{6.996}                & \multicolumn{1}{l|}{7.019}          &   \multicolumn{1}{l|}{4.380}               & \multicolumn{1}{l|}{6.239}                & \multicolumn{1}{l|}{6.361}          &   \multicolumn{1}{l|}{742}               \\ \hline
+\end{tabular}
+% \end{table}
+\end{document}

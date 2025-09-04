@@ -1,0 +1,38 @@
+
+\documentclass[a4paper,fleqn]{ieeecolor}
+
+\usepackage[authoryear,longnamesfirst]{natbib}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\setcounter{MaxMatrixCols}{12}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Proof}{Proof}
+\usepackage{lineno}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mhchem}
+\usepackage{hyperref}
+
+\begin{document}
+
+% Tabel 5
+Table 5: Re-Clustering patient and detecting outlier data in each cluster
+% \begin{table}[h]
+\centering
+% \caption{Re-Clustering patient to detect outlier data }
+\label{outlier}
+\begin{tabular}{|l|lll|lll|}
+\hline
+\multicolumn{1}{|c|}{\multirow{2}{*}{\textbf{\begin{tabular}[c]{@{}c@{}}Patients\\ Cluster\end{tabular}}}} & \multicolumn{3}{c|}{\textbf{Treshold 1\_80}}                                                   & \multicolumn{3}{c|}{\textbf{Treshold 2\_80}}                                                   \\ \cline{2-7} 
+\multicolumn{1}{|c|}{}                                                                                     & \multicolumn{1}{l|}{\textbf{minMax}} & \multicolumn{1}{l|}{\textbf{minSum}} & \textbf{meanSum} & \multicolumn{1}{l|}{\textbf{minMax}} & \multicolumn{1}{l|}{\textbf{minSum}} & \textbf{meanSum} \\ \hline
+T2DM Mean                                                                                         & \multicolumn{1}{l|}{1.199}                & \multicolumn{1}{l|}{1.205}                &  \multicolumn{1}{l|}{1.205}                & \multicolumn{1}{l|}{1.199}                & \multicolumn{1}{l|}{1.205}                &  \multicolumn{1}{l|}{1.205}                \\ \hline
+T2DM outlier                                                                                      & \multicolumn{1}{l|}{11}                & \multicolumn{1}{l|}{5}                &  \multicolumn{1}{l|}{5}                & \multicolumn{1}{l|}{11}                & \multicolumn{1}{l|}{5}                &  \multicolumn{1}{l|}{5}                \\ \hline
+non-T2DM Mean                                                                                     & \multicolumn{1}{l|}{348}                & \multicolumn{1}{l|}{325}          & \multicolumn{1}{l|}{2.848}                 & \multicolumn{1}{l|}{1.076}                & \multicolumn{1}{l|}{960}          &  \multicolumn{1}{l|}{6.449}                \\ \hline
+non-T2DM outlier                                                                                  & \multicolumn{1}{l|}{1}                & \multicolumn{1}{l|}{1}                &  \multicolumn{1}{l|}{117}                & \multicolumn{1}{l|}{30}                & \multicolumn{1}{l|}{24}                &  \multicolumn{1}{l|}{154}                \\ \hline
+Healthy Mean                                                                                      & \multicolumn{1}{l|}{6.846}                & \multicolumn{1}{l|}{6.604}          &  \multicolumn{1}{l|}{4.343}                & \multicolumn{1}{l|}{5.836}                & \multicolumn{1}{l|}{5.821}          &  \multicolumn{1}{l|}{665}                \\ \hline
+Healthy outlier                                                                                   & \multicolumn{1}{l|}{150}                & \multicolumn{1}{l|}{415}                &   \multicolumn{1}{l|}{37}               & \multicolumn{1}{l|}{403}                & \multicolumn{1}{l|}{540}                &   \multicolumn{1}{l|}{77}               \\ \hline
+\end{tabular}
+% \end{table}
+
+\end{document}
